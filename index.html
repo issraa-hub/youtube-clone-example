@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube Clone | Israa</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+
+<header class="header">
+
+    <div class="header-left">
+
+        <button class="menu-button" id="menuBtn">☰</button>
+
+        <a href="#" class="logo">
+            <span class="youtube-icon">▶</span>
+            YouTube
+            <small>CLONE</small>
+        </a>
+
+    </div>
+
+    <div class="search-area">
+        <input type="text" id="searchInput"
+               placeholder="Search">
+        <button class="search-button" id="searchBtn">⌕</button>
+    </div>
+
+    <div class="header-right">
+
+        <button class="mic">🎙</button>
+
+        <button class="create-button">＋ Create</button>
+
+        <div class="profile">I</div>
+
+    </div>
+
+</header>
+
+
+<!-- ===== SIDEBAR ===== -->
+
+<aside class="sidebar" id="sidebar">
+
+    <div class="side-item active">
+        <span>⌂</span> Home
+    </div>
+
+    <div class="side-item">
+        <span>▶</span> Shorts
+    </div>
+
+    <div class="side-item">
+        <span>▣</span> Subscriptions
+    </div>
+
+    <hr>
+
+    <h4>You &nbsp; ›</h4>
+
+    <div class="side-item">
+        <span>◷</span> History
+    </div>
+
+    <div class="side-item">
+        <span>▤</span> Playlists
+    </div>
+
+    <div class="side-item">
+        <span>♥</span> Liked videos
+    </div>
+
+    <hr>
+
+    <h4>Explore</h4>
+
+    <div class="side-item">
+        <span>🔥</span> Trending
+    </div>
+
+    <div class="side-item">
+        <span>🎵</span> Music
+    </div>
+
+    <div class="side-item">
+        <span>🎮</span> Gaming
+    </div>
+
+    <div class="side-item">
+        <span>📰</span> News
+    </div>
+
+</aside>
+
+
+<!-- ===== MAIN ===== -->
+
+<main class="main" id="main">
+
+    <!-- CATEGORIES -->
+
+    <div class="categories">
+
+        <button class="category active" data-category="All">
+            All
+        </button>
+
+        <button class="category" data-category="Music">
+            Music
+        </button>
+
+        <button class="category" data-category="Coding">
+            Coding
+        </button>
+
+        <button class="category" data-category="Gaming">
+            Gaming
+        </button>
+
+        <button class="category" data-category="Technology">
+            Technology
+        </button>
+
+        <button class="category" data-category="Movies">
+            Movies
+        </button>
+
+        <button class="category" data-category="Design">
+            Design
+        </button>
+
+        <button class="category" data-category="Education">
+            Education
+        </button>
+
+    </div>
+
+
+    <!-- VIDEOS -->
+
+    <div class="video-grid" id="videoGrid">
+
+
+        <!-- VIDEO 1 -->
+
+        <article class="video-card"
+            data-category="Coding"
+            data-title="HTML CSS Full Course for Beginners">
+
+            <div class="thumbnail">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
+                     alt="Coding workspace">
+                <span class="duration">2:15:30</span>
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar">D</div>
+
+                <div class="video-details">
+                    <h3>HTML & CSS Full Course for Beginners</h3>
+                    <p class="channel-name">Dev Academy ✓</p>
+                    <p class="video-stats">125K views · 2 weeks ago</p>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- VIDEO 2 -->
+
+        <article class="video-card"
+            data-category="Music"
+            data-title="Relaxing Music Beautiful Nature">
+
+            <div class="thumbnail">
+                <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600"
+                     alt="Beautiful nature">
+                <span class="duration">45:20</span>
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar">M</div>
+
+                <div class="video-details">
+                    <h3>Relaxing Music & Beautiful Nature</h3>
+                    <p class="channel-name">Music World ✓</p>
+                    <p class="video-stats">2.4M views · 1 month ago</p>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- VIDEO 3 -->
+
+        <article class="video-card"
+            data-category="Gaming"
+            data-title="Amazing Gaming Adventures">
+
+            <div class="thumbnail">
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600"
+                     alt="Gaming setup">
+                <span class="duration">18:45</span>
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar">G</div>
+
+                <div class="video-details">
+                    <h3>Amazing Gaming Adventures You Should Try</h3>
+                    <p class="channel-name">Gaming Zone ✓</p>
+                    <p class="video-stats">850K views · 3 days ago</p>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- VIDEO 4 -->
+
+        <article class="video-card"
+            data-category="Technology"
+            data-title="The Future of Artificial Intelligence">
+
+            <div class="thumbnail">
+                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600"
+                     alt="Artificial intelligence">
+                <span class="duration">12:36</span>
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar">T</div>
+
+                <div class="video-details">
+                    <h3>The Future of Artificial Intelligence</h3>
+                    <p class="channel-name">Tech Vision ✓</p>
+                    <p class="video-stats">450K views · 5 days ago</p>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- VIDEO 5 -->
+
+        <article class="video-card"
+            data-category="Design"
+            data-title="Modern UI UX Design Tutorial">
+
+            <div class="thumbnail">
+                <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600"
+                     alt="Creative design">
+                <span class="duration">25:10</span>
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar">U</div>
+
+                <div class="video-details">
+                    <h3>Modern UI/UX Design Tutorial</h3>
+                    <p class="channel-name">Creative Studio ✓</p>
+                    <p class="video-stats">320K views · 1 week ago</p>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- VIDEO 6 -->
+
+        <article class="video-card"
+            data-category="Movies"
+            data-title="Best Cinematic Movie Scenes">
+
+            <div class="thumbnail">
+                <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600"
+                     alt="Cinema">
+                <span class="duration">16:42</span>
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar">C</div>
+
+                <div class="video-details">
+                    <h3>Best Cinematic Movie Scenes</h3>
+                    <p class="channel-name">Cinema World ✓</p>
+                    <p class="video-stats">1.2M views · 2 months ago</p>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- VIDEO 7 -->
+
+        <article class="video-card"
+            data-category="Education"
+            data-title="Learn English Every Day">
+
+            <div class="thumbnail">
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600"
+                     alt="Learning">
+                <span class="duration">32:15</span>
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar">E</div>
+
+                <div class="video-details">
+                    <h3>Learn English Every Day - Beginner Lesson</h3>
+                    <p class="channel-name">English Hub ✓</p>
+                    <p class="video-stats">95K views · 4 days ago</p>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- VIDEO 8 -->
+
+        <article class="video-card"
+            data-category="Coding"
+            data-title="JavaScript Projects for Beginners">
+
+            <div class="thumbnail">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600"
+                     alt="JavaScript coding">
+                <span class="duration">58:22</span>
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar">J</div>
+
+                <div class="video-details">
+                    <h3>JavaScript Projects for Beginners</h3>
+                    <p class="channel-name">Code Academy ✓</p>
+                    <p class="video-stats">210K views · 6 days ago</p>
+                </div>
+
+            </div>
+        </article>
+
+
+        <!-- VIDEO 9 -->
+
+        <article class="video-card"
+            data-category="Technology"
+            data-title="Amazing Modern Technology">
+
+            <div class="thumbnail">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600"
+                     alt="Technology">
+                <span class="duration">10:08</span>
+            </div>
+
+            <div class="video-info">
+
+                <div class="channel-avatar">N</div>
+
+                <div class="video-details">
+                    <h3>Amazing Modern Technology You Need to Know</h3>
+                    <p class="channel-name">Next Tech ✓</p>
+                    <p class="video-stats">670K views · 2 weeks ago</p>
+                </div>
+
+            </div>
+        </article>
+
+
+        <div class="no-results" id="noResults">
+            <span>⌕</span>
+            <h3>No videos found</h3>
+            <p>Try searching for something else.</p>
+        </div>
+
+    </div>
+
+
+    <footer>
+        <p>© 2026 Israa | YouTube Clone Project</p>
+        <p style="margin-top:8px;">Designed & developed for learning purposes.</p>
+    </footer>
+
+</main>
+
+
+<!-- ===== JAVASCRIPT ===== -->
+
+<script>
+
+// SIDEBAR TOGGLE
+
+const menuBtn = document.getElementById("menuBtn");
+const sidebar = document.getElementById("sidebar");
+const main = document.getElementById("main");
+
+menuBtn.addEventListener("click", function() {
+    sidebar.classList.toggle("collapsed");
+    main.classList.toggle("expanded");
+});
+
+
+// SEARCH FUNCTION
+
+const searchInput = document.getElementById("searchInput");
+const searchBtn = document.getElementById("searchBtn");
+
+const videos = document.querySelectorAll(".video-card");
+const noResults = document.getElementById("noResults");
+
+let currentCategory = "All";
+
+function filterVideos() {
+
+    const searchValue = searchInput.value.toLowerCase().trim();
+
+    let visibleCount = 0;
+
+    videos.forEach(video => {
+
+        const title = video.dataset.title.toLowerCase();
+        const category = video.dataset.category;
+
+        const matchesSearch = title.includes(searchValue);
+        const matchesCategory =
+            currentCategory === "All" ||
+            category === currentCategory;
+
+        if (matchesSearch && matchesCategory) {
+
+            video.style.display = "block";
+            visibleCount++;
+
+        } else {
+
+            video.style.display = "none";
+
+        }
+
+    });
+
+    noResults.style.display =
+        visibleCount === 0 ? "block" : "none";
+}
+
+searchBtn.addEventListener("click", filterVideos);
+
+searchInput.addEventListener("input", filterVideos);
+
+searchInput.addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+        filterVideos();
+    }
+});
+
+
+// CATEGORY FILTER
+
+const categories = document.querySelectorAll(".category");
+
+categories.forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        categories.forEach(category => {
+            category.classList.remove("active");
+        });
+
+        this.classList.add("active");
+
+        currentCategory = this.dataset.category;
+
+        filterVideos();
+
+    });
+
+});
+
+
+// OPEN YOUTUBE SEARCH WHEN CLICKING A VIDEO
+
+videos.forEach(video => {
+
+    video.addEventListener("click", function() {
+
+        const title = this.dataset.title;
+
+        const url =
+            "https://www.youtube.com/results?search_query=" +
+            encodeURIComponent(title);
+
+        window.open(url, "_blank");
+
+    });
+
+});
+
+
+// SIDEBAR ACTIVE ITEM
+
+document.querySelectorAll(".side-item").forEach(item => {
+
+    item.addEventListener("click", function() {
+
+        document.querySelectorAll(".side-item").forEach(el => {
+            el.classList.remove("active");
+        });
+
+        this.classList.add("active");
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
